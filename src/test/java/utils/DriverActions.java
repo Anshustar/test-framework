@@ -8,7 +8,7 @@ public class DriverActions {
 
     public static WebElement getElement(WebDriver driver, String xpath){
         return driver.findElement(By.xpath("xpath"));
-        //comment
+        //comment-3
     }
 
     public static String getText(WebDriver driver, String xpath){
